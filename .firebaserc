@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "appetec-c80f0",
+    "etec": "appetec-c80f0"
+  },
+  "targets": {},
+  "etags": {}
+}
